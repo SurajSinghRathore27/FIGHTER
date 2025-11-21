@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu/Main Menu.unity
+    guid: f1bde68cab9407f409f47e36206b72ff
+  - enabled: 1
+    path: Assets/Scenes/Stage Selection/Stage Selection.unity
+    guid: 8a9ac526d10a9124783c50012a4a1b0e
+  - enabled: 1
+    path: Assets/Scenes/Stone/Stoneage.unity
+    guid: 53259e24181fd6e45992a737a5c33ca6
+  - enabled: 1
+    path: Assets/Scenes/Lava/Lava.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Beach/Beach.unity
+    guid: 85c7ffb8df11c4048915f76f64188ede
+  - enabled: 1
+    path: Assets/Scenes/Grassland/Grasslands.unity
+    guid: 4fe2de8190f59cc4a93d91441ba0de85
+  m_configObjects: {}

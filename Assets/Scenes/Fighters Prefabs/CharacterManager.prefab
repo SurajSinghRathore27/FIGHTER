@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2169245052552984899
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8639957278447550129}
+  - component: {fileID: 260283957478616176}
+  m_Layer: 0
+  m_Name: CharacterManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8639957278447550129
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2169245052552984899}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 90.37949, y: -4.743466, z: 2.9808838}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &260283957478616176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2169245052552984899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a524ef3fbaba4bc4c9cc5df6b09a6754, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fighterPrefabs:
+  - fighterName: A12
+    fighterPrefab: {fileID: 2125609399123789681, guid: be4e2c91c0e17454e92652622e353058, type: 3}
+  - fighterName: Amy
+    fighterPrefab: {fileID: 3027948027188985551, guid: 94eb6542806be1240ae035e2be9f1308, type: 3}
+  - fighterName: DevilMan
+    fighterPrefab: {fileID: 2310309460179285921, guid: 6a787386a0fb1c74881b3da2a9c31132, type: 3}
+  - fighterName: Kwesi
+    fighterPrefab: {fileID: 7873981981527253659, guid: cdf227f770a57d34d9596a758d1adba9, type: 3}
+  - fighterName: MachoMan
+    fighterPrefab: {fileID: 8212562801241440253, guid: 7c42f0b5be524b4489d147122f3eb066, type: 3}
+  - fighterName: Roi
+    fighterPrefab: {fileID: 6644673970710703062, guid: f8c4c6ea81aeb1e449142ceefbe7fd63, type: 3}
+  - fighterName: X-Man
+    fighterPrefab: {fileID: 8010952960112081655, guid: 8583c070d5612754785a1a159f511925, type: 3}
+  - fighterName: KimYuna
+    fighterPrefab: {fileID: 4691295030077529581, guid: 201f93ad2068478419007dc50c0c4dc3, type: 3}
+  player1SpawnPoint: {fileID: 0}
+  player2SpawnPoint: {fileID: 0}
+  defaultPlayer1Position: {x: -5, y: 0}
+  defaultPlayer2Position: {x: 5, y: 0}
+  cameraController: {fileID: 0}
+  showDebugLogs: 1

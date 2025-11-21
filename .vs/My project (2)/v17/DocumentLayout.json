@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ds710\\Unity\\My project (2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\CharacterSelectionPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CharacterSelectionPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PauseManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\PauseManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\StageSpecialPowers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\StageSpecialPowers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\SimpleHeathBar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\SimpleHeathBar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerInputHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\PlayerInputHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\HealthBarScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\HealthBarC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FightingCameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\FightingCameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\CharacterManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\CharacterManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Main Menu\\Mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Main Menu\\Mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighters\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighters\\Fighter2D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Dummyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighters\\Dummyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighter 1\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\InstantFighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\InstantFighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Optionsmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Optionsmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\HealthBarC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Stone\\HealthBarC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\DualPlayerManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\DualPlayerManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\FighterDiagnostic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Stone\\FighterDiagnostic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\FightingCameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\FightingCameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FighterSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\FighterSetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fighter2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Fighter 1\\fighter2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PauseManager.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PauseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\PauseManager.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PauseManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\PauseManager.cs",
+              "ViewState": "AgIAABgBAAAAAAAAAADwvyQBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:25:24.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mainmenu.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Main Menu\\Mainmenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Main Menu\\Mainmenu.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Main Menu\\Mainmenu.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Main Menu\\Mainmenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:19:50.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CharacterManager.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\CharacterManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CharacterManager.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\CharacterManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CharacterManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:33:01.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FightingCameraController.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FightingCameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\FightingCameraController.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FightingCameraController.cs",
+              "RelativeToolTip": "Assets\\Scenes\\FightingCameraController.cs",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAAAABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:13:59.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HealthBarC.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\HealthBarC.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarC.cs",
+              "RelativeToolTip": "Assets\\Scenes\\HealthBarC.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:55:18.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HealthBarScript.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\HealthBarScript.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\HealthBarScript.cs",
+              "RelativeToolTip": "Assets\\Scenes\\HealthBarScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:05:47.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scenes\\PlayerController.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAADwv+IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:59:02.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerInputHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerInputHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\PlayerInputHandler.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\PlayerInputHandler.cs",
+              "RelativeToolTip": "Assets\\Scenes\\PlayerInputHandler.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAIsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:33:59.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimpleHeathBar.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\SimpleHeathBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\SimpleHeathBar.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\SimpleHeathBar.cs",
+              "RelativeToolTip": "Assets\\Scenes\\SimpleHeathBar.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAADwv8cAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:36:31.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CharacterSelectionPanel.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\CharacterSelectionPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\CharacterSelectionPanel.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\CharacterSelectionPanel.cs",
+              "RelativeToolTip": "Assets\\CharacterSelectionPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:41:51.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StageSelectionPanel.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Stage Selection\\StageSelectionPanel.cs",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAAAOsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:49:30.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StageSpecialPowers.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\StageSpecialPowers.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\StageSpecialPowers.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\StageSpecialPowers.cs",
+              "RelativeToolTip": "Assets\\Scenes\\StageSpecialPowers.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAAAGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:24:53.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighters\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighters\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:13:42.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Fighter2D.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2D.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighters\\Fighter2D.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2D.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighters\\Fighter2D.cs",
+              "ViewState": "AgIAAFICAAAAAAAAAAAIwGcCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:57:54.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "fightercontroller.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fightercontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighter 1\\fightercontroller.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fightercontroller.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighter 1\\fightercontroller.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:07:46.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InstantFighter.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\InstantFighter.cs",
+              "RelativeDocumentMoniker": "Assets\\InstantFighter.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\InstantFighter.cs",
+              "RelativeToolTip": "Assets\\InstantFighter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:56:22.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Optionsmenucontroller.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Optionsmenucontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\Optionsmenucontroller.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Optionsmenucontroller.cs",
+              "RelativeToolTip": "Assets\\Optionsmenucontroller.cs",
+              "ViewState": "AgIAAA0CAAAAAAAAAAAAACkCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:49:30.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HealthBarC.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\HealthBarC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Stone\\HealthBarC.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\HealthBarC.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Stone\\HealthBarC.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAjwJMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T23:17:35.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DualPlayerManager.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\DualPlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\DualPlayerManager.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\DualPlayerManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\DualPlayerManager.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAmwPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:03:54.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dummyscript.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Dummyscript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighters\\Dummyscript.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Dummyscript.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighters\\Dummyscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:32:26.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FighterDiagnostic.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\FighterDiagnostic.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Stone\\FighterDiagnostic.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Stone\\FighterDiagnostic.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Stone\\FighterDiagnostic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwCkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:00:18.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ShapesAnim.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs",
+              "RelativeDocumentMoniker": "Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs",
+              "RelativeToolTip": "Assets\\ComicArtUI\\Script\\UI\\Shapes\\ShapesAnim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:28:14.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FightingCameraController.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\FightingCameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\FightingCameraController.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\FightingCameraController.cs",
+              "RelativeToolTip": "Assets\\FightingCameraController.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAAIwEgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:02:13.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Fighter2Denhanced.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighters\\Fighter2Denhanced.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAuwI0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:17:49.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FighterSetup.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FighterSetup.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\FighterSetup.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\FighterSetup.cs",
+              "RelativeToolTip": "Assets\\Scenes\\FighterSetup.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:09:27.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "fighter2d.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fighter2d.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Fighter 1\\fighter2d.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Scenes\\Fighter 1\\fighter2d.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Fighter 1\\fighter2d.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAewD8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:54:18.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FighterAnimationDemoFREE.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs",
+              "RelativeDocumentMoniker": "Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs",
+              "RelativeToolTip": "Assets\\ExplosiveLLC\\Fighter Pack Bundle FREE\\Demo Elements\\Code\\FighterAnimationDemoFREE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:39:59.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "fightercontroller.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\fightercontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\fightercontroller.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\fightercontroller.cs",
+              "RelativeToolTip": "Assets\\fightercontroller.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:28:34.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PreviewCharacter.cs",
+              "DocumentMoniker": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs",
+              "RelativeDocumentMoniker": "Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs",
+              "ToolTip": "C:\\Users\\ds710\\Unity\\My project (2)\\Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs",
+              "RelativeToolTip": "Assets\\Ubuntunux_BattleZone\\Misc\\PreviewCharacter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:20:36.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
